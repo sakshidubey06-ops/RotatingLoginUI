@@ -1,0 +1,99 @@
+
+   body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle ,#010e14 , #052733 , #2c5364);
+    font-family: Arial, Helvetica, sans-serif;
+        
+  }
+    
+
+  .login-box{
+     width: 300px;
+     height: 300px;
+     padding: 30px;
+     background: rgba(0,0,0,0.55);
+     border-radius: 50%;
+     box-shadow: 0 0 25px cyan;
+     text-align: center;
+     align-items: center;
+     gap: 12px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     position:relative;
+     z-index: 1; 
+     color: azure;
+    
+  }
+  .login-box::before{
+    content: "";
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    background:conic-gradient(rgb(60, 61, 61) 0deg,transparent 90deg, rgb(1, 83, 83) 180deg, transparent 270deg);
+    animation: spin 2s linear infinite;
+    z-index: -1;
+    filter: blur(1px);
+  }
+   @keyframes spin{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+   }
+     
+  .login-box h2{
+    color: cyan;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+.login-box input{
+    width: 160px;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 18px;
+    border: 2px solid cyan;
+    background: transparent;
+    color: white;
+    outline: none;
+    text-align: center;
+    font-size: 14px;
+}
+ .login-box input::placeholder{
+  color: #bdbdbd;
+  font-weight: 600;
+ }
+.login-box p{
+    color: white;
+    font-size: 14px;
+    margin: 10px 0;
+    cursor: pointer;
+    
+
+}
+button{
+    margin-top: 15px;
+    width: 160px;
+    padding: 8px 25px;
+    border-radius: 20px;
+    border: none;
+    background:rgb(49, 222, 222);
+    color: rgb(24, 2, 2);
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+  
+}
+ .forgot{
+  color: white;
+  font-size: 12px;
+  margin: 6px 0;
+  cursor:pointer;
+ }
+ .login-box button:hover{
+  background-color: #ddb902;
+  transform: scale(1.o5);
+ }
